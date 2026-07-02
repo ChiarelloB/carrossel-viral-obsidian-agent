@@ -1,8 +1,6 @@
 param(
-  [ValidateSet("separado", "atual")]
   [string]$ModoObsidian = $env:BC_OBSIDIAN_MODE,
   [string]$Time = $env:BC_DAILY_TIME,
-  [ValidateSet("codex", "claude")]
   [string]$Agent = $env:BC_AGENT,
   [string]$RepoOwner = "ChiarelloB",
   [string]$RepoName = "carrossel-viral-obsidian-agent",
@@ -39,11 +37,15 @@ function Ask-Agent {
   throw "Opcao invalida. Use 1 ou 2."
 }
 
-if (-not $ModoObsidian) {
+if ([string]::IsNullOrWhiteSpace($ModoObsidian)) {
   $ModoObsidian = Ask-Mode
 }
 
-if (-not $Time) {
+if ($ModoObsidian -notin @("separado", "atual")) {
+  throw "ModoObsidian invalido. Use 'separado' ou 'atual'."
+}
+
+if ([string]::IsNullOrWhiteSpace($Time)) {
   $Time = Read-Host "Que horas voce quer que eu rode isso todo dia? Use HH:mm, exemplo 08:30"
 }
 
@@ -51,8 +53,12 @@ if ($Time -notmatch '^(?:[01]\d|2[0-3]):[0-5]\d$') {
   throw "Horario invalido. Use formato 24h HH:mm, exemplo 08:30."
 }
 
-if (-not $Agent) {
+if ([string]::IsNullOrWhiteSpace($Agent)) {
   $Agent = Ask-Agent
+}
+
+if ($Agent -notin @("codex", "claude")) {
+  throw "Agent invalido. Use 'codex' ou 'claude'."
 }
 
 New-Item -ItemType Directory -Force -Path $TempRoot, $InstallBase | Out-Null

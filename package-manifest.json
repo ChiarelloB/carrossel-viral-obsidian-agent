@@ -1,0 +1,9 @@
+{
+  "name": "carrossel-viral-obsidian-agent",
+  "title": "Carrossel Viral Obsidian Agent",
+  "creator": "Bruno Chiarello",
+  "author": "Bruno Chiarello",
+  "version": "1.0.0",
+  "description": "Vault Obsidian instalavel por comando para gerar roteiros de carrossel com Codex, Claude Code e ChatGPT.",
+  "installCommand": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"irm https://raw.githubusercontent.com/ChiarelloB/carrossel-viral-obsidian-agent/main/install.ps1 | iex\""
+}

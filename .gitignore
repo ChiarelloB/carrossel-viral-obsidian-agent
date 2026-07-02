@@ -1,0 +1,7 @@
+*.zip
+*.bak-*
+*.backup-*
+Obsidian Vault/rotinas/agendamento.json
+Obsidian Vault/rotinas/instalacao-obsidian.json
+Obsidian Vault/rotinas/primeira-configuracao.json
+Obsidian Vault/logs/*.log

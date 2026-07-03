@@ -37,11 +37,13 @@ O arquivo principal é:
 
 `01_slides_h1_corpo.md`
 
+No final dele ja existe um prompt pronto para GPT Image 2.
+
 ## 5. Depois do roteiro
 
 No Codex/ChatGPT, o agente pergunta se deve criar os 10 cards visuais usando a imagem de referência enviada.
 
-No Claude Code, envie o arquivo `01_slides_h1_corpo.md` no ChatGPT e peça para criar os cards com GPT Image 2 usando a imagem de referência.
+No Claude Code, envie o arquivo `01_slides_h1_corpo.md` no ChatGPT/GPT Image 2 junto da imagem de referência, usando o prompt que ja esta no final do arquivo.
 
 ## 6. Validar antes de enviar
 
@@ -49,6 +51,7 @@ Confira se:
 
 - o roteiro tem 10 slides;
 - cada slide tem H1 e corpo;
-- não existe direção visual no arquivo inicial;
+- não existe direção visual por slide no arquivo inicial;
 - não existe pedido de imagem no arquivo inicial;
+- existe prompt pronto para GPT Image 2 no final;
 - não existe promessa impossível, garantia de resultado ou dado inventado.

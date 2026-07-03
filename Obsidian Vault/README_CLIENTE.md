@@ -2,7 +2,7 @@
 
 Este pacote contém um agente de roteiro de carrosséis para Obsidian, Codex e Claude Code.
 
-Ele gera roteiros com 10 slides, cada slide com H1 e corpo, seguindo a estratégia e as restrições de cada empresa.
+Ele gera roteiros com 10 slides, cada slide com H1 e corpo, seguindo a estratégia e as restrições de cada empresa. No final do mesmo arquivo, ele já anexa um prompt pronto para GPT Image 2.
 
 Ele também guarda memória de aprovação, reprovação e ajustes para melhorar as próximas entregas com o tempo.
 
@@ -24,7 +24,7 @@ Você quer instalar este agente como:
 
 Depois pergunta o horário da rotina diária.
 
-Com isso, o script `scripts/setup-primeira-configuracao.ps1` configura o Obsidian e o agendamento.
+Com isso, o script `scripts/setup-primeira-configuracao.ps1` no Windows ou `scripts/setup-primeira-configuracao.sh` no Mac configura o Obsidian e o agendamento.
 
 ## Empresas
 
@@ -43,20 +43,19 @@ Conteúdo:
 
 Cada entrega deve conter:
 
-- `01_slides_h1_corpo.md`: roteiro dos 10 cards, com H1 e corpo.
+- `01_slides_h1_corpo.md`: roteiro dos 10 cards, com H1, corpo e prompt pronto para GPT Image 2 no final.
 
-Não deve conter na fase 1:
+Não deve conter antes do prompt final:
 
-- direção visual;
+- direção visual por slide;
 - pedido de imagem;
-- prompt de geração visual;
 - checklist obrigatório.
 
 ## Depois do roteiro
 
 No Codex/ChatGPT, o agente pode perguntar se deve criar os 10 cards visuais usando a imagem de referência enviada.
 
-No Claude Code, o agente apenas orienta o usuário a enviar `01_slides_h1_corpo.md` no ChatGPT e pedir a criação com GPT Image 2 usando a imagem de referência.
+No Claude Code, o agente apenas orienta o usuário a enviar `01_slides_h1_corpo.md` no ChatGPT/GPT Image 2 junto da imagem de referência, usando o prompt final do arquivo.
 
 ## Memória e evolução
 

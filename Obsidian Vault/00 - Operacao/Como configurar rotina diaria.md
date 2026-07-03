@@ -14,7 +14,9 @@ Depois deve perguntar:
 Que horas você quer que eu rode isso todo dia? Responda em formato 24h, por exemplo 08:30 ou 18:00.
 ```
 
-Depois que modo e horário forem definidos, rode na raiz do vault:
+Depois que modo e horário forem definidos, rode na raiz do vault.
+
+## Windows
 
 ```powershell
 .\scripts\setup-primeira-configuracao.ps1 -ModoObsidian separado -Time "08:30" -Agent codex
@@ -36,6 +38,30 @@ A configuração cria uma Tarefa Agendada do Windows chamada:
 
 `ObsidianCarrosselViralDiario`
 
+## Mac
+
+Vault separado:
+
+```bash
+./scripts/setup-primeira-configuracao.sh --modo separado --time "08:30" --agent codex
+```
+
+Claude Code:
+
+```bash
+./scripts/setup-primeira-configuracao.sh --modo separado --time "08:30" --agent claude
+```
+
+Dentro do vault atual:
+
+```bash
+./scripts/setup-primeira-configuracao.sh --modo atual --time "08:30" --agent codex
+```
+
+A configuração cria um LaunchAgent do macOS chamado:
+
+`com.brunochiarello.carrosselviral`
+
 ## Onde fica a configuração
 
 Depois de configurar, os arquivos aparecem em:
@@ -46,6 +72,14 @@ Depois de configurar, os arquivos aparecem em:
 
 ## Como remover
 
+Windows:
+
 ```powershell
 .\scripts\remover-agendamento-diario.ps1
+```
+
+Mac:
+
+```bash
+./scripts/remover-agendamento-diario.sh
 ```

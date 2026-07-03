@@ -43,4 +43,8 @@ if (-not $hasOrigin) {
 
 Write-Host "Publicado em: https://github.com/$Owner/$Repo"
 Write-Host "Comando de instalacao:"
-Write-Host "powershell -NoProfile -ExecutionPolicy Bypass -Command `"irm https://raw.githubusercontent.com/$Owner/$Repo/main/install.ps1 | iex`""
+Write-Host "Windows:"
+Write-Host "powershell -NoProfile -ExecutionPolicy Bypass -Command `"irm https://raw.githubusercontent.com/$Owner/$Repo/main/install-v3.ps1 | iex`""
+Write-Host ""
+Write-Host "Mac:"
+Write-Host "/bin/bash -c `"`$(curl -fsSL https://raw.githubusercontent.com/$Owner/$Repo/main/install-mac.sh)`""

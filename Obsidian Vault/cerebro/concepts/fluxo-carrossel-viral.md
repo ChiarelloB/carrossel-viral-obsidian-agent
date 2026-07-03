@@ -20,9 +20,10 @@ Não pedir referência visual na fase 1.
 4. Criar uma tese central simples.
 5. Quebrar a tese em 10 slides.
 6. Transformar cada slide em H1 + corpo.
-7. Salvar `01_slides_h1_corpo.md`.
-8. Registrar a entrega no histórico.
-9. Depois da entrega, seguir a regra Codex/ChatGPT ou Claude Code para a fase visual.
+7. Anexar no final o prompt pronto para GPT Image 2.
+8. Salvar `01_slides_h1_corpo.md`.
+9. Registrar a entrega no histórico.
+10. Depois da entrega, seguir a regra Codex/ChatGPT ou Claude Code para a fase visual.
 
 ## Estrutura dos 10 slides
 
@@ -51,10 +52,10 @@ Somente depois de `01_slides_h1_corpo.md` existir.
 
 No Codex/ChatGPT, perguntar se deve criar os 10 cards visuais usando a referência enviada.
 
-No Claude Code, orientar o usuário a enviar o arquivo no ChatGPT e pedir a criação com GPT Image 2 usando a imagem de referência.
+No Claude Code, orientar o usuário a enviar o arquivo no ChatGPT/GPT Image 2 junto da imagem de referência, usando o prompt final.
 
 ## Saída da fase 1
 
 A entrega fica em `entregas/` com:
 
-- `01_slides_h1_corpo.md`
+- `01_slides_h1_corpo.md`, com 10 slides H1/corpo e prompt pronto para GPT Image 2 no final.

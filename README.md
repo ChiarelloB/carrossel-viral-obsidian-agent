@@ -2,43 +2,59 @@
 
 Criador: **Bruno Chiarello**
 
-Agente para Obsidian + Codex/Claude Code que gera roteiros de carrossel em duas fases:
+Agente para Obsidian + Codex/Claude Code que gera roteiros de carrossel para:
 
-1. Primeiro gera somente `01_slides_h1_corpo.md`, com 10 slides, H1 e corpo.
-2. Depois, no Codex/ChatGPT, pergunta se deve criar os 10 cards visuais usando imagem de referência.
-3. No Claude Code, orienta o usuário a enviar o roteiro no ChatGPT e criar com GPT Image 2.
+- FG Vistos
+- Herdus Timepieces
+- Atlas Migration
 
-## Instalação por comando
+## O que ele entrega
 
-Depois que este repositório estiver publicado no GitHub, o cliente instala com:
+1. Gera `01_slides_h1_corpo.md` com exatamente 10 slides.
+2. Cada slide tem H1 e corpo.
+3. No final do mesmo arquivo, inclui um prompt pronto para GPT Image 2.
+4. O usuario copia esse prompt, cola no ChatGPT/GPT Image 2 e anexa a imagem de referencia.
+5. A primeira etapa nunca pede imagem antes do roteiro.
+
+## Instalacao no Windows
+
+Abra o PowerShell e rode:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/ChiarelloB/carrossel-viral-obsidian-agent/main/install.ps1 | iex"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/ChiarelloB/carrossel-viral-obsidian-agent/main/install-v3.ps1 | iex"
 ```
 
-## Instalação com variáveis
+## Instalacao no MacBook
 
-Vault separado, rotina às 08:30, usando Codex:
+Abra o Terminal e rode:
 
-```powershell
-$env:BC_OBSIDIAN_MODE='separado'; $env:BC_DAILY_TIME='08:30'; $env:BC_AGENT='codex'; powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/ChiarelloB/carrossel-viral-obsidian-agent/main/install.ps1 | iex"
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/ChiarelloB/carrossel-viral-obsidian-agent/main/install-mac.sh)"
 ```
 
-Adicionar ao vault atual, rotina às 18:00, usando Claude Code:
+## Instalacao com variaveis
+
+Windows, vault separado, rotina as 08:30, usando Codex:
 
 ```powershell
-$env:BC_OBSIDIAN_MODE='atual'; $env:BC_DAILY_TIME='18:00'; $env:BC_AGENT='claude'; powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/ChiarelloB/carrossel-viral-obsidian-agent/main/install.ps1 | iex"
+$env:BC_OBSIDIAN_MODE='separado'; $env:BC_DAILY_TIME='08:30'; $env:BC_AGENT='codex'; powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/ChiarelloB/carrossel-viral-obsidian-agent/main/install-v3.ps1 | iex"
+```
+
+Mac, vault separado, rotina as 08:30, usando Codex:
+
+```bash
+BC_OBSIDIAN_MODE=separado BC_DAILY_TIME=08:30 BC_AGENT=codex /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/ChiarelloB/carrossel-viral-obsidian-agent/main/install-mac.sh)"
 ```
 
 ## O instalador faz
 
 - Baixa o pacote do GitHub.
-- Instala em `%LOCALAPPDATA%\BrunoChiarello\CarrosselViralObsidianAgent`.
-- Pergunta se deve registrar como vault separado ou adicionar ao vault atual.
-- Cria a rotina diária no Windows.
-- Mantém a primeira experiência sem pedir imagem antes do roteiro.
+- Pergunta se deve criar um vault separado ou adicionar ao vault atual.
+- Pergunta o horario da rotina diaria.
+- Configura a rotina diaria no Windows Task Scheduler ou no macOS LaunchAgents.
+- Mantem o uso simples: o cliente escreve `vamos começar`, envia Instagram + conteudo e recebe o arquivo pronto.
 
-## Publicação
+## Publicacao
 
 Se o GitHub CLI estiver instalado e autenticado:
 
@@ -46,6 +62,6 @@ Se o GitHub CLI estiver instalado e autenticado:
 .\publish-github.ps1
 ```
 
-O repositório sugerido é:
+Repositorio:
 
 `ChiarelloB/carrossel-viral-obsidian-agent`

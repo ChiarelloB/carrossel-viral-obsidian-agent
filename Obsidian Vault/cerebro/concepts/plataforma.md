@@ -20,6 +20,7 @@ em:
 
 - `01_slides_h1_corpo.md`;
 - 10 slides com H1 e corpo;
+- prompt pronto para GPT Image 2 no final do arquivo;
 - registro de histórico para aprendizado futuro.
 
 ## O que não entra na fase 1
@@ -27,14 +28,13 @@ em:
 - referência visual;
 - pedido de imagem;
 - direção visual por slide;
-- prompt final de geração visual;
 - checklist obrigatório.
 
 ## Depois da fase 1
 
 No Codex/ChatGPT, o agente pergunta se deve criar os 10 cards visuais usando a imagem de referência enviada.
 
-No Claude Code, o agente orienta o usuário a mandar `01_slides_h1_corpo.md` no ChatGPT e pedir a criação com GPT Image 2 usando a imagem de referência.
+No Claude Code, o agente orienta o usuário a mandar `01_slides_h1_corpo.md` no ChatGPT/GPT Image 2 junto da imagem de referência, usando o prompt final do arquivo.
 
 ## Fonte principal do comportamento
 
@@ -65,4 +65,4 @@ O agente não deve entregar só uma ideia. Ele deve entregar um roteiro copiáve
 
 Com o tempo, o agente deve aprender quais conteúdos foram aprovados, reprovados ou ajustados, usando esse histórico para melhorar as próximas entregas.
 
-Na primeira configuração, o agente deve perguntar se o cliente quer instalar como vault separado ou dentro do vault atual do Obsidian, e executar `scripts/setup-primeira-configuracao.ps1`.
+Na primeira configuração, o agente deve perguntar se o cliente quer instalar como vault separado ou dentro do vault atual do Obsidian, e executar `scripts/setup-primeira-configuracao.ps1` no Windows ou `scripts/setup-primeira-configuracao.sh` no Mac.

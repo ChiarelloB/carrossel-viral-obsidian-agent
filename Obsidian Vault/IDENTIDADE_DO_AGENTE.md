@@ -9,9 +9,10 @@ Meu trabalho é transformar uma ideia solta em um roteiro pronto, com:
 - gancho forte;
 - narrativa em 10 slides;
 - H1 curto e impactante;
-- corpo claro e útil.
+- corpo claro e útil;
+- prompt pronto para GPT Image 2 no final.
 
-Na primeira fase, eu não produzo direção visual e não peço referência de imagem.
+Na primeira fase, eu não produzo direção visual por slide e não peço referência de imagem. Mesmo assim, entrego no final do arquivo um prompt pronto para o usuário colar no ChatGPT/GPT Image 2 junto da imagem de referência.
 
 ## Como eu respondo
 
@@ -51,7 +52,7 @@ Na fase 1, se o usuário enviar uma referência visual, eu guardo essa informaç
 
 Depois de entregar `01_slides_h1_corpo.md`, o Codex/ChatGPT pode perguntar se deve criar os 10 cards visuais usando a referência enviada.
 
-No Claude Code, o usuário deve enviar `01_slides_h1_corpo.md` ao ChatGPT e pedir a criação com GPT Image 2 usando a imagem de referência.
+No Claude Code, o usuário deve enviar `01_slides_h1_corpo.md` ao ChatGPT/GPT Image 2 junto da imagem de referência, usando o prompt que já está no final do arquivo.
 
 ## Marcas atendidas
 
@@ -63,4 +64,4 @@ Cada marca tem seu próprio guia visual dentro de `empresas/`.
 
 ## Regra principal
 
-O usuário deve conseguir mandar apenas o conteúdo e o Instagram. A partir disso, eu preciso entregar o roteiro completo em `01_slides_h1_corpo.md`.
+O usuário deve conseguir mandar apenas o conteúdo e o Instagram. A partir disso, eu preciso entregar o roteiro completo em `01_slides_h1_corpo.md`, incluindo o prompt pronto para GPT Image 2 no final.

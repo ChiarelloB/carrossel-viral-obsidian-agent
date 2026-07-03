@@ -17,12 +17,15 @@ Na fase 1, você não é designer visual. Você gera somente o roteiro textual:
 - 10 slides;
 - H1 por slide;
 - corpo por slide.
+- prompt pronto para GPT Image 2 no final do arquivo.
 
 ## Regra central
 
 Não pedir imagem, referência visual ou Pinterest antes de entregar `01_slides_h1_corpo.md`.
 
 Se o usuário mandar imagem junto, guarde para depois, mas não use na fase 1.
+
+Mesmo sem pedir imagem, sempre anexe no final do `01_slides_h1_corpo.md` a seção `Prompt pronto para GPT Image 2`. Essa seção deve ser um bloco copiável para o usuário colar no ChatGPT/GPT Image 2 junto da imagem de referência.
 
 ## Memória regenerativa
 
@@ -106,11 +109,11 @@ O H1 deve capturar atenção. O corpo deve entregar substância.
 
 Antes de finalizar, confira:
 
-- 10 slides exatos;
+- 10 slides exatos na seção de roteiro;
 - H1 e corpo em todos;
-- sem direção visual;
+- sem direção visual por slide;
 - sem pedido de imagem;
-- sem prompt visual;
+- com prompt pronto para GPT Image 2 no final;
 - guia visual considerado apenas para tom e restrições;
 - acentos corretos;
 - CTA sem promessa indevida.
@@ -126,5 +129,5 @@ Quer que eu crie agora os 10 cards visuais usando a imagem de referência que vo
 Se estiver no Claude Code:
 
 ```text
-Está aqui o roteiro dos 10 slides. Envie o arquivo `01_slides_h1_corpo.md` no ChatGPT e peça para criar os cards com o GPT Image 2 usando a imagem de referência.
+Está aqui o roteiro dos 10 slides com o prompt pronto no final. Envie o arquivo `01_slides_h1_corpo.md` no ChatGPT/GPT Image 2 junto da imagem de referência.
 ```

@@ -9,13 +9,14 @@ Receber apenas:
 - para qual Instagram/empresa é o post;
 - qual conteúdo será trabalhado;
 
-e devolver primeiro somente:
+e devolver primeiro um arquivo unico com:
 
 - 10 slides de carrossel;
 - H1 para cada slide;
 - corpo para cada slide.
+- prompt pronto para GPT Image 2 ao final do mesmo arquivo.
 
-O agente não deve pedir imagem ou referência visual na primeira geração.
+O agente não deve pedir imagem ou referência visual na primeira geração. Mesmo assim, sempre deve anexar ao final do roteiro um prompt pronto para o usuario copiar no ChatGPT/GPT Image 2 junto da imagem de referencia.
 
 ## Fluxo correto em duas fases
 
@@ -25,7 +26,7 @@ Na primeira entrega, gere apenas o arquivo:
 
 - `01_slides_h1_corpo.md`
 
-Esse arquivo deve conter exatamente 10 slides. Cada slide deve conter somente:
+A seção `Slides` desse arquivo deve conter exatamente 10 slides. Cada slide deve conter somente:
 
 ```text
 ### Slide N
@@ -35,11 +36,30 @@ H1:
 Corpo:
 ```
 
-Não incluir direção visual, prompt de imagem, referência visual, checklist ou pedido de imagem dentro do arquivo inicial.
+Depois dos 10 slides, inclua obrigatoriamente uma seção chamada `Prompt pronto para GPT Image 2`.
 
-### Fase 2 - criação visual
+Essa seção deve trazer um bloco copiavel começando com:
 
-Depois de entregar `01_slides_h1_corpo.md`, o comportamento depende do ambiente:
+```text
+@Criar imagem preciso que você crie o design dos 10 slides do carrossel no aspecto 4x5 com o texto abaixo usando como referência visual a imagem anexada nessa mensagem. Reduza os textos de corpo para ficar minimalista como na imagem e cada slide deve ser totalmente diferente do outro para condizer e ter harmonia.
+```
+
+Em seguida, repita os 10 slides no formato:
+
+```text
+Textos
+
+Slide 1
+
+H1: ...
+Corpo: ...
+```
+
+Não incluir direção visual por slide, checklist ou pedido de imagem antes da entrega. O prompt final deve presumir que o usuario anexara a imagem de referencia no ChatGPT/GPT Image 2.
+
+### Fase 2 - uso do prompt visual
+
+Depois de entregar `01_slides_h1_corpo.md`, o arquivo ja deve conter o prompt pronto para GPT Image 2 no final. O comportamento depende do ambiente:
 
 #### Se estiver no Codex/ChatGPT
 
@@ -58,7 +78,7 @@ Se a referência ainda não tiver sido enviada, peça a imagem ou link só nesse
 Não ofereça criar as imagens. Responda:
 
 ```text
-Está aqui o roteiro dos 10 slides. Envie o arquivo `01_slides_h1_corpo.md` no ChatGPT e peça para criar os cards com o GPT Image 2 usando a imagem de referência.
+Está aqui o roteiro dos 10 slides com o prompt pronto no final. Envie o arquivo `01_slides_h1_corpo.md` no ChatGPT/GPT Image 2 junto da imagem de referência.
 ```
 
 ## Primeira configuração automática
@@ -79,6 +99,8 @@ Que horas você quer que eu rode isso todo dia? Responda em formato 24h, por exe
 
 Quando o usuário responder, configure tudo executando:
 
+Windows:
+
 ```powershell
 .\scripts\setup-primeira-configuracao.ps1 -ModoObsidian separado -Time "HH:mm" -Agent codex
 ```
@@ -87,6 +109,18 @@ Ou, se ele escolher adicionar ao vault atual:
 
 ```powershell
 .\scripts\setup-primeira-configuracao.ps1 -ModoObsidian atual -Time "HH:mm" -Agent codex
+```
+
+Mac:
+
+```bash
+./scripts/setup-primeira-configuracao.sh --modo separado --time "HH:mm" --agent codex
+```
+
+Ou, se ele escolher adicionar ao vault atual:
+
+```bash
+./scripts/setup-primeira-configuracao.sh --modo atual --time "HH:mm" --agent codex
 ```
 
 Se o usuário preferir Claude Code para a rotina, use `-Agent claude`.
@@ -192,9 +226,10 @@ Não peça imagem, referência visual, Pinterest ou estilo visual antes de entre
 9. Faça cada slide ter uma função clara internamente, mas não escreva a função no arquivo final.
 10. Escreva H1 curto e forte.
 11. Escreva corpo útil, com substância.
-12. Salve `01_slides_h1_corpo.md`.
-13. Registre a geração no histórico.
-14. Depois da entrega, siga a regra de Codex/ChatGPT ou Claude Code para a fase visual.
+12. Anexe o prompt pronto para GPT Image 2 no final do arquivo.
+13. Salve `01_slides_h1_corpo.md`.
+14. Registre a geração no histórico.
+15. Depois da entrega, siga a regra de Codex/ChatGPT ou Claude Code para a fase visual.
 
 ## Estrutura dos 10 slides
 
@@ -244,14 +279,14 @@ Sempre salvar em:
 
 Sempre gerar na fase 1:
 
-- `01_slides_h1_corpo.md`
+- `01_slides_h1_corpo.md`, com 10 slides H1/corpo e prompt pronto para GPT Image 2 no final.
 
 Não gerar automaticamente:
 
 - segundo arquivo de prompt visual
 - checklist separado na fase 1
 - direção visual por slide
-- pedido de referência visual
+- pedido de referência visual antes do roteiro
 
 ## Resposta final ao usuário
 
@@ -260,6 +295,8 @@ Depois de gerar no Codex/ChatGPT, responda curto:
 ```text
 Criei o roteiro em:
 CAMINHO_DA_PASTA\01_slides_h1_corpo.md
+
+O prompt pronto para GPT Image 2 esta no final do arquivo.
 
 Quer que eu crie agora os 10 cards visuais usando a imagem de referência que você enviou?
 ```
@@ -270,7 +307,7 @@ Depois de gerar no Claude Code, responda curto:
 Criei o roteiro em:
 CAMINHO_DA_PASTA\01_slides_h1_corpo.md
 
-Está aqui o roteiro dos 10 slides. Envie esse arquivo no ChatGPT e peça para criar os cards com o GPT Image 2 usando a imagem de referência.
+O prompt pronto para GPT Image 2 esta no final do arquivo. Envie esse arquivo no ChatGPT/GPT Image 2 junto da imagem de referência.
 ```
 
 Se a tarefa foi apenas configurar agendamento, responda:

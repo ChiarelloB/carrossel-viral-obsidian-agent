@@ -18,17 +18,18 @@ Regras:
 - não peça imagem;
 - não peça referência visual;
 - não gere direção visual;
-- não gere prompt de imagem;
 - salve em entregas/YYYY-MM-DD_empresa_slug_topico_slug/;
 - gere somente 01_slides_h1_corpo.md;
+- inclua no final do arquivo a seção `Prompt pronto para GPT Image 2`;
+- dentro dessa seção, gere o bloco copiável começando com `@Criar imagem preciso que você crie o design dos 10 slides do carrossel no aspecto 4x5`;
 - escreva em português do Brasil;
-- use exatamente 10 slides;
+- use exatamente 10 slides na seção de roteiro;
 - cada slide deve ter apenas H1 e corpo;
 - registre a entrega em memoria/historico-geracoes.md com status pendente.
 
 Depois de gerar:
 - se estiver no Codex/ChatGPT, pergunte se deve criar agora os 10 cards visuais usando a imagem de referência que o usuário enviou;
-- se estiver no Claude Code, diga para enviar o arquivo 01_slides_h1_corpo.md no ChatGPT e pedir a criação com GPT Image 2 usando a imagem de referência.
+- se estiver no Claude Code, diga para enviar o arquivo 01_slides_h1_corpo.md no ChatGPT/GPT Image 2 junto da imagem de referência, usando o prompt que já está no final do arquivo.
 
 Depois, responda somente com o caminho do arquivo criado e a próxima pergunta/instrução conforme o ambiente.
 ```
@@ -49,6 +50,7 @@ Regras:
 - não peça referência visual;
 - não gere direção visual;
 - gere somente 01_slides_h1_corpo.md;
+- inclua no final do arquivo a seção `Prompt pronto para GPT Image 2`;
 - registre a entrega em memoria/historico-geracoes.md com status pendente.
 
 Depois, responda somente com o caminho do arquivo criado e a próxima pergunta/instrução conforme o ambiente.

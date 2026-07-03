@@ -53,7 +53,8 @@ Esse arquivo tem:
 
 - 10 slides;
 - H1 de cada slide;
-- corpo de cada slide.
+- corpo de cada slide;
+- prompt pronto para GPT Image 2 no final.
 
 Ele não pede imagem na primeira etapa.
 
@@ -61,7 +62,7 @@ Ele não pede imagem na primeira etapa.
 
 No Codex/ChatGPT, ele pergunta se deve criar os 10 cards visuais usando a imagem de referência enviada.
 
-No Claude Code, ele orienta a enviar o arquivo `01_slides_h1_corpo.md` no ChatGPT e pedir para criar com GPT Image 2 usando a imagem de referência.
+No Claude Code, ele orienta a enviar o arquivo `01_slides_h1_corpo.md` no ChatGPT/GPT Image 2 junto da imagem de referência, usando o prompt final do arquivo.
 
 ## Como ele aprende
 

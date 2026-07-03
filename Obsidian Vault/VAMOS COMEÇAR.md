@@ -16,7 +16,7 @@ Depois eu pergunto:
 Que horas você quer que eu rode isso todo dia? Responda em formato 24h, por exemplo 08:30 ou 18:00.
 ```
 
-Com essas respostas, eu configuro o Obsidian e crio a tarefa diária do Windows.
+Com essas respostas, eu configuro o Obsidian e crio a tarefa diária no Windows ou no Mac.
 
 Depois disso, você só precisa me mandar:
 
@@ -43,6 +43,7 @@ Explique por que o planejamento migratório não deve começar pela compra da pa
 - 10 slides de carrossel.
 - H1 para cada slide.
 - Corpo para cada slide.
+- Prompt pronto para GPT Image 2 no final do arquivo.
 - Registro no histórico para eu aprender com aprovação, reprovação e ajustes.
 
 ## Depois do roteiro
@@ -56,7 +57,7 @@ Quer que eu crie agora os 10 cards visuais usando a imagem de referência que vo
 Se estiver no Claude Code, ele deve dizer:
 
 ```text
-Está aqui o roteiro dos 10 slides. Envie o arquivo `01_slides_h1_corpo.md` no ChatGPT e peça para criar os cards com o GPT Image 2 usando a imagem de referência.
+Está aqui o roteiro dos 10 slides com o prompt pronto no final. Envie o arquivo `01_slides_h1_corpo.md` no ChatGPT/GPT Image 2 junto da imagem de referência.
 ```
 
 ## Pedido pronto para copiar

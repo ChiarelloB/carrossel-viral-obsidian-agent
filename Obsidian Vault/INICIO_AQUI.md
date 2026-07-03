@@ -41,7 +41,7 @@ Depois peça ao Codex ou Claude Code:
 gere o roteiro do carrossel viral com esse pedido
 ```
 
-Não envie imagem como requisito inicial. A referência visual entra somente depois do roteiro.
+Não envie imagem como requisito inicial. O roteiro já sai com um prompt pronto para GPT Image 2 no final; a referência visual entra quando o usuário copiar esse prompt no ChatGPT/GPT Image 2.
 
 ### Brief completo
 
@@ -58,14 +58,14 @@ O agente deve salvar em `entregas/`:
 
 Esse arquivo deve conter:
 
-- exatamente 10 slides;
+- exatamente 10 slides na seção de roteiro;
 - H1 para cada slide;
-- corpo para cada slide.
+- corpo para cada slide;
+- prompt pronto para GPT Image 2 no final.
 
-Não deve conter:
+Não deve conter antes do prompt final:
 
-- direção visual;
-- prompt de imagem;
+- direção visual por slide;
 - checklist;
 - pedido de referência visual.
 
@@ -73,7 +73,7 @@ Não deve conter:
 
 No Codex/ChatGPT, depois da entrega, o agente pergunta se deve criar os 10 cards visuais usando a imagem de referência enviada.
 
-No Claude Code, o agente orienta o usuário a enviar `01_slides_h1_corpo.md` no ChatGPT e pedir a criação com GPT Image 2 usando a imagem de referência.
+No Claude Code, o agente orienta o usuário a enviar `01_slides_h1_corpo.md` no ChatGPT/GPT Image 2 junto da imagem de referência, usando o prompt que já está no final do arquivo.
 
 ## Arquivos principais
 

@@ -8,7 +8,7 @@
 4. Ele escreve: `vamos começar`.
 5. O agente pergunta se deve instalar como vault separado ou dentro do vault atual.
 6. O agente pergunta o horário diário.
-7. Codex ou Claude Code executa `scripts/setup-primeira-configuracao.ps1`.
+7. Codex ou Claude Code executa `scripts/setup-primeira-configuracao.ps1` no Windows ou `scripts/setup-primeira-configuracao.sh` no Mac.
 
 ## Opções de instalação
 
@@ -28,6 +28,8 @@ Se já existir uma pasta com esse nome, ele cria uma pasta com data no nome para
 
 ## Comando manual, se precisar
 
+### Windows
+
 Vault separado:
 
 ```powershell
@@ -40,12 +42,28 @@ Dentro do vault atual:
 .\scripts\setup-primeira-configuracao.ps1 -ModoObsidian atual -Time "08:30" -Agent codex
 ```
 
+### Mac
+
+Vault separado:
+
+```bash
+./scripts/setup-primeira-configuracao.sh --modo separado --time "08:30" --agent codex
+```
+
+Dentro do vault atual:
+
+```bash
+./scripts/setup-primeira-configuracao.sh --modo atual --time "08:30" --agent codex
+```
+
 ## Depois da instalação
 
-O agente gera primeiro apenas:
+O agente gera primeiro:
 
 `01_slides_h1_corpo.md`
 
+Esse arquivo ja inclui o prompt pronto para GPT Image 2 no final.
+
 Depois, no Codex/ChatGPT, pode perguntar se deve criar os cards visuais com a referência.
 
-No Claude Code, orienta o usuário a mandar o arquivo no ChatGPT e criar com GPT Image 2.
+No Claude Code, orienta o usuário a mandar o arquivo no ChatGPT/GPT Image 2 junto da imagem de referência, usando o prompt final.

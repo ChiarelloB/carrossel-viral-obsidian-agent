@@ -1,32 +1,61 @@
-# Prompt fase 2 - criar cards no ChatGPT
+# Prompt pronto para GPT Image 2
 
-Use este modelo somente depois que `01_slides_h1_corpo.md` já existir.
+Use este modelo no final de todo `01_slides_h1_corpo.md`.
 
-Não use este modelo na primeira geração do roteiro.
+O usuario nao precisa mandar imagem antes do roteiro. Ele copia este bloco, cola no ChatGPT/GPT Image 2 e anexa a imagem de referencia na mesma mensagem.
 
 ```text
-Crie um carrossel para Instagram com 10 cards quadrados em 1080x1080 usando a imagem de referência enviada como direção visual.
+@Criar imagem preciso que você crie o design dos 10 slides do carrossel no aspecto 4x5 com o texto abaixo usando como referência visual a imagem anexada nessa mensagem. Reduza os textos de corpo para ficar minimalista como na imagem e cada slide deve ser totalmente diferente do outro para condizer e ter harmonia.
 
-EMPRESA:
-{{EMPRESA}}
+Textos
 
-TEMA:
-{{TEMA}}
+Slide 1
 
-REGRAS VISUAIS:
-- Use a imagem de referência apenas como direção de composição, ritmo, paleta, hierarquia tipográfica e atmosfera.
-- Não copie a arte original.
-- Não replique marca de terceiros.
-- Não use personagens, logos ou elementos protegidos da referência.
-- Texto grande e legível.
-- H1 com destaque máximo.
-- Corpo menor, mas ainda legível.
-- Acentos corretos em português do Brasil.
-- Não cortar palavras.
-- Não sobrepor texto em elementos importantes.
-- Manter unidade visual em todos os cards.
+H1: {{H1_01}}
+Corpo: {{CORPO_01}}
 
-CONTEÚDO DOS CARDS:
+Slide 2
 
-{{COLE_AQUI_OS_10_SLIDES_DO_ARQUIVO_01_SLIDES_H1_CORPO}}
+H1: {{H1_02}}
+Corpo: {{CORPO_02}}
+
+Slide 3
+
+H1: {{H1_03}}
+Corpo: {{CORPO_03}}
+
+Slide 4
+
+H1: {{H1_04}}
+Corpo: {{CORPO_04}}
+
+Slide 5
+
+H1: {{H1_05}}
+Corpo: {{CORPO_05}}
+
+Slide 6
+
+H1: {{H1_06}}
+Corpo: {{CORPO_06}}
+
+Slide 7
+
+H1: {{H1_07}}
+Corpo: {{CORPO_07}}
+
+Slide 8
+
+H1: {{H1_08}}
+Corpo: {{CORPO_08}}
+
+Slide 9
+
+H1: {{H1_09}}
+Corpo: {{CORPO_09}}
+
+Slide 10
+
+H1: {{H1_10}}
+Corpo: {{CORPO_10}}
 ```

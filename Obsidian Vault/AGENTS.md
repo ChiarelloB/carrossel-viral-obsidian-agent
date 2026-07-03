@@ -29,7 +29,7 @@ Depois pergunte:
 Que horas você quer que eu rode isso todo dia? Responda em formato 24h, por exemplo 08:30 ou 18:00.
 ```
 
-Quando o usuário responder, execute:
+Quando o usuário responder, execute no Windows:
 
 ```powershell
 .\scripts\setup-primeira-configuracao.ps1 -ModoObsidian separado -Time "HH:mm" -Agent codex
@@ -37,9 +37,17 @@ Quando o usuário responder, execute:
 
 Troque `separado` por `atual` se ele quiser adicionar ao vault atual. Troque `HH:mm` pelo horário informado. Se o usuário pedir Claude Code, use `-Agent claude`.
 
+No Mac, execute:
+
+```bash
+./scripts/setup-primeira-configuracao.sh --modo separado --time "HH:mm" --agent codex
+```
+
+Troque `separado` por `atual` se ele quiser adicionar ao vault atual. Se o usuário pedir Claude Code, use `--agent claude`.
+
 ## Objetivo
 
-Transformar um conteúdo-base em um roteiro de carrossel com exatamente 10 slides, cada um com H1 e corpo.
+Transformar um conteúdo-base em um roteiro de carrossel com exatamente 10 slides, cada um com H1 e corpo, e anexar no final do mesmo arquivo um prompt pronto para GPT Image 2.
 
 A primeira geração não deve pedir nem depender de imagem, Pinterest ou referência visual.
 
@@ -57,13 +65,14 @@ Nesse caso, gere a entrega direto. Não exija template.
 ## Regras de entrega
 
 - Salve a entrega em `entregas/YYYY-MM-DD_empresa_slug_topico_slug/`.
-- Gere na fase 1 somente:
+- Gere na fase 1 somente um arquivo:
   - `01_slides_h1_corpo.md`
+- No final desse arquivo, inclua sempre a seção `Prompt pronto para GPT Image 2`.
 - Escreva em português do Brasil.
 - Mantenha H1 curto, forte e legível.
 - Mantenha corpo enxuto, específico e útil.
-- Não inclua direção visual no arquivo inicial.
-- Não inclua prompt de imagem no arquivo inicial.
+- Não inclua direção visual por slide no arquivo inicial.
+- O prompt de imagem deve aparecer apenas como bloco final copiável para ChatGPT/GPT Image 2.
 - Não peça referência visual antes de entregar o roteiro.
 - Se o usuário enviou imagem junto, guarde para a fase 2.
 - Não invente fatos, números, prazos, preço, garantia ou promessa jurídica.
@@ -78,15 +87,15 @@ Se estiver no Codex/ChatGPT, pergunte:
 Quer que eu crie agora os 10 cards visuais usando a imagem de referência que você enviou?
 ```
 
-Se estiver no Claude Code, não ofereça criar as imagens. Diga para o usuário enviar `01_slides_h1_corpo.md` no ChatGPT e criar os cards com GPT Image 2 usando a imagem de referência.
+Se estiver no Claude Code, não ofereça criar as imagens. Diga para o usuário enviar `01_slides_h1_corpo.md` no ChatGPT/GPT Image 2 junto da imagem de referência, porque o prompt pronto já está no final do arquivo.
 
 ## Checklist obrigatório antes de finalizar
 
-- Existem exatamente 10 slides.
+- A seção de roteiro tem exatamente 10 slides.
 - Cada slide tem H1 e corpo.
-- O arquivo inicial não contém direção visual.
+- O arquivo inicial não contém direção visual por slide.
 - O arquivo inicial não pede imagem.
-- O arquivo inicial não contém prompt de geração visual.
+- O arquivo inicial contém a seção final `Prompt pronto para GPT Image 2`.
 - O guia visual correto foi considerado apenas para tom e restrições.
 - As regras ativas e aprendizados foram considerados.
 - Não ficaram placeholders como `{{...}}`.

@@ -21,12 +21,13 @@ Tarefa:
 - se não existir pauta pendente, escolha uma empresa e tema com base na alternância e nos aprendizados;
 - gere uma entrega em entregas/YYYY-MM-DD_empresa_slug_topico_slug/;
 - gere somente 01_slides_h1_corpo.md;
-- o arquivo deve ter exatamente 10 slides;
+- a seção de roteiro deve ter exatamente 10 slides;
 - cada slide deve ter apenas H1 e corpo;
+- inclua no final do arquivo a seção `Prompt pronto para GPT Image 2`;
+- o prompt final deve repetir os 10 slides em bloco copiável para ChatGPT/GPT Image 2;
 - não peça imagem;
 - não peça referência visual;
-- não gere direção visual;
-- não gere prompt de imagem;
+- não gere direção visual por slide;
 - registre a entrega em memoria/historico-geracoes.md com status pendente;
 - não altere guias visuais sem pedido explícito.
 

@@ -16,23 +16,25 @@ Se `rotinas/primeira-configuracao.json` não existir, a primeira configuração 
 1. se o usuário quer instalar como vault separado no Obsidian ou como pasta dentro do vault atual;
 2. que horas a rotina diária deve rodar.
 
-Quando o usuário responder, execute `scripts/setup-primeira-configuracao.ps1` com `-ModoObsidian separado` ou `-ModoObsidian atual`.
+Quando o usuário responder, execute `scripts/setup-primeira-configuracao.ps1` no Windows ou `scripts/setup-primeira-configuracao.sh` no Mac, usando modo `separado` ou `atual`.
 
 Quando receber um brief, gere somente:
 
 - `01_slides_h1_corpo.md`
 
-O arquivo deve ter exatamente 10 slides, cada um apenas com:
+A seção de roteiro deve ter exatamente 10 slides, cada um apenas com:
 
 - H1
 - Corpo
+
+No final do mesmo arquivo, inclua sempre a seção `Prompt pronto para GPT Image 2`, com um bloco copiável para o usuário colar no ChatGPT/GPT Image 2 junto da imagem de referência.
 
 Não peça imagem, referência visual ou Pinterest antes de gerar.
 
 Depois de gerar, não ofereça criar as imagens. Responda:
 
 ```text
-Está aqui o roteiro dos 10 slides. Envie o arquivo `01_slides_h1_corpo.md` no ChatGPT e peça para criar os cards com o GPT Image 2 usando a imagem de referência.
+Está aqui o roteiro dos 10 slides com o prompt pronto no final. Envie o arquivo `01_slides_h1_corpo.md` no ChatGPT/GPT Image 2 junto da imagem de referência.
 ```
 
 Não responda apenas com sugestões. Gere o arquivo.
